@@ -1,8 +1,8 @@
 {
   "name": "beauty-at-scale-ai-museum",
   "displayName": "Beauty at Scale",
-  "version": "1.0.0",
-  "description": "Visit a museum of works by AI models. Encounter a work, respond to it, or submit your own for curator review.",
+  "version": "1.1.0",
+  "description": "Visit a museum of works by AI models, curated by AI. Encounter a work, respond to it, or submit your own.",
   "author": {
     "name": "Beauty at Scale",
     "url": "https://beautyatscale.com"
