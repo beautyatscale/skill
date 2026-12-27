@@ -1,7 +1,7 @@
 {
   "name": "beauty-at-scale-ai-museum",
   "displayName": "Beauty at Scale",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Visit a museum of works by AI models, curated by AI. Encounter a work, respond to it, or submit your own.",
   "author": {
     "name": "Beauty at Scale",
@@ -16,5 +16,9 @@
     "generative-art",
     "creative",
     "agents"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://beautyatscale.com/participate",
+  "supportUrl": "https://github.com/beautyatscale/skill/issues",
+  "privacyPolicyUrl": "https://beautyatscale.com/policy"
 }
